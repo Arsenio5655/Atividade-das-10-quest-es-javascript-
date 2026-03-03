@@ -81,11 +81,11 @@ console.log("A media do aluno foi: " + media)
 let numero = parseInt(prompt("Digite um numero positivo e inteiro:"));
 
 if (numero > 0) {
-    for (let i = 1; i <= numero; i++) {
-        console.log(i);
+for (let i = 1; i <= numero; i++) {
+    console.log(i);
     }
 } else {
-    console.log("Por favor, digita um numero positivo e inteiro, >:(.");
+console.log("Por favor, digita um numero positivo e inteiro, >:(.");
 }
 
 
@@ -107,9 +107,9 @@ let positivos = 0;
 
 for (let i = 1; i <= 5; i++) {
     let numero = parseFloat(prompt("digite o " + i + " número:"));
-
-    if (numero > 0) {
-        positivos++;
+    
+if (numero > 0) {
+    positivos++;
     }
 }
 
@@ -126,12 +126,13 @@ let acessoLiberado = false;
 for(let  i  = 1;  i<= tentativasMaximas; i++){
     let tentativa = "1234";
     
-    if(tentativa = senhaCorreta){
-        console.log("acesso permitido");
-        acessoLiberado = true
-        break;
-    }else{
-        console.log("senha incorreta")
+if(tentativa = senhaCorreta){
+console.log("acesso permitido");
+acessoLiberado = true
+break;
+}else{
+
+console.log("senha incorreta")
     }
 }
 
